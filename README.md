@@ -54,50 +54,84 @@ I believe in learning through implementation: understanding concepts, building p
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:F7C948,100:0B1220&height=2" width="100%" alt=""/>
 
-<h2 align="center">02 · Technology Stack</h2>
 
 <div align="center">
 
-**Programming Languages**
+<h2>02 · Technology & Engineering Stack</h2>
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark" alt="Programming languages"/>
+<h3>Programming Languages</h3>
 
-<br/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark" alt="Programming Languages"/>
 
-**Frontend & Backend**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,fastapi&theme=dark" alt="Development technologies"/>
+<h3>Frontend & Backend Engineering</h3>
 
-<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,fastapi&theme=dark" alt="Frontend and Backend"/>
 
-**Databases & Developer Tools**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,git,github,vscode,postman&theme=dark" alt="Tools and databases"/>
+<h3>Data Science & Analytics</h3>
 
-<br/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+<img src="https://img.shields.io/badge/Statistics-0B1220?style=for-the-badge&logoColor=white" alt="Statistics"/>
 
-**Data Science**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib&theme=dark" alt="Data science tools"/>
+<h3>Machine Learning & Artificial Intelligence</h3>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-Foundations-F7C948?style=for-the-badge&labelColor=0B1220" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Supervised%20Learning-0B1220?style=for-the-badge" alt="Supervised Learning"/>
+<img src="https://img.shields.io/badge/Regression%20%26%20Classification-0B1220?style=for-the-badge" alt="Regression and Classification"/>
+<img src="https://img.shields.io/badge/Model%20Evaluation-0B1220?style=for-the-badge" alt="Model Evaluation"/>
+
+<br/><br/>
+
+<h3>Generative AI & Agentic AI</h3>
+
+<img src="https://img.shields.io/badge/LLMs-Exploring-F7C948?style=for-the-badge&labelColor=0B1220" alt="LLMs"/>
+<img src="https://img.shields.io/badge/RAG-Exploring-F7C948?style=for-the-badge&labelColor=0B1220" alt="RAG"/>
+<img src="https://img.shields.io/badge/AI%20Agents-Exploring-F7C948?style=for-the-badge&labelColor=0B1220" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Multi--Agent%20Systems-Exploring-F7C948?style=for-the-badge&labelColor=0B1220" alt="Multi Agent Systems"/>
+
+<br/><br/>
+
+<h3>AI Development & Integration</h3>
+
+<img src="https://img.shields.io/badge/Google%20Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/Ollama-0B1220?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/LLM%20Application%20Development-0B1220?style=for-the-badge" alt="LLM Development"/>
+
+<br/><br/>
+
+<h3>Databases & Developer Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,git,github,vscode,postman,vercel&theme=dark" alt="Databases and Tools"/>
 
 </div>
 
-<table>
-<tr>
-<td><b>Used in projects</b></td>
-<td>Next.js, TypeScript, FastAPI, Java, PostgreSQL, Supabase, Zustand, Gemini API</td>
-</tr>
-<tr>
-<td><b>Foundations</b></td>
-<td>Python, C++, NumPy, Pandas, Matplotlib, Machine Learning fundamentals</td>
-</tr>
-<tr>
-<td><b>Currently exploring</b></td>
-<td>LLMs, RAG, AI Agents, Multi-Agent Orchestration</td>
-</tr>
-</table>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:F7C948,100:0B1220&height=2" width="100%" alt=""/>
+### Areas of Technical Focus
+
+| Domain | Technologies & Concepts |
+|---|---|
+| Programming | Python, Java, C++, JavaScript |
+| Data Science | NumPy, Pandas, Matplotlib, Seaborn |
+| Statistics | Correlation, Statistical Analysis |
+| Machine Learning | Regression, Classification, Model Evaluation |
+| Generative AI | LLMs, RAG, Prompt Engineering |
+| Agentic AI | AI Agents, Tools, Memory, Orchestration |
+| Backend | FastAPI, APIs, PostgreSQL |
+| Software Engineering | DSA, Algorithms, Git |
+
+<sub>My skills reflect a combination of hands-on experience, foundational knowledge and technologies currently being explored.</sub>
+
+</div>
+
 
 <h2 align="center">03 · Featured Projects</h2>
 
@@ -286,19 +320,27 @@ Preparing to contribute to real-world projects, understand unfamiliar codebases 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:F7C948,100:0B1220&height=2" width="100%" alt=""/>
 
+
 <h2 align="center">06 · Contribution Activity</h2>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijith-bhima/vijith-bhima/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijith-bhima/vijith-bhima/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/vijith-bhima/vijith-bhima/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
-
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/vijith-bhima/vijith-bhima/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/vijith-bhima/vijith-bhima/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/vijith-bhima/vijith-bhima/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:F7C948,100:0B1220&height=2" width="100%" alt=""/>
 
 <h2 align="center">07 · Open Source Interests</h2>
 
